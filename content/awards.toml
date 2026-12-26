@@ -1,54 +1,105 @@
 type = "card"
-title = "Awards"
-description = "Honours, grants and work for the community."
+title = "Awards & Honors"
+description = "Selected national scholarships, academic distinctions, mathematics & engineering competitions, and community service."
 columns = 2
 
-# Besides these fields, a card can have image, link, links, tags and badges.
 [[items]]
-title = "Best Paper Award"
-subtitle = "Example Conference on Number Theory"
-date = "2024"
-content = "For [a constructive proof](/publications/smith2024constructive), with John Smith and Alan Turing."
+title = "National Scholarship (×2)"
+subtitle = "Ministry of Education of the People's Republic of China"
+date = "2022–2023 & 2023–2024"
+content = "Awarded twice consecutively to the top-ranked undergraduate students nationwide (~0.2%) for exceptional academic achievement and research performance."
+badges = ["National Honor"]
 icon = "trophy"
 
 [[items]]
-title = "Doctoral Scholarship"
-subtitle = "University of Example"
-date = "2025 – 2028"
-content = "Three years of funding for research on open quantum systems."
-icon = "graduation-cap"
+title = "Silvercorp Mining Scholarship"
+subtitle = "China University of Geosciences (Beijing) · RMB 10,000"
+date = "2025–2026"
+content = "Prestigious senior-year corporate merit scholarship recognizing top academic standing (Major Rank 1/23), first-author publications, and national competition excellence."
+badges = ["Scholarship"]
+icon = "award"
 
 [[items]]
-title = "Thesis Prize"
-subtitle = "School of Science, University of Example"
-date = "2025"
-content = "For the best bachelor's thesis of the year in physics."
+title = "National College Mathematics Competition — Second Prize (×2)"
+subtitle = "Chinese Mathematical Society · Non-Mathematics Category A"
+date = "Dec. 2023 & Dec. 2024"
+content = "Two-time National Second Prize winner in the 15th and 16th National College Mathematics Competitions, alongside 1st Prize (34th) and 2nd Prize (35th) in the Beijing Division."
+badges = ["National Prize"]
 icon = "medal"
 
 [[items]]
-title = "Travel Grant"
-subtitle = "Example Physical Society"
-date = "2023"
-content = "For a talk at the Example Conference on Computational Physics in Tokyo."
-icon = "plane"
+title = "Academic Excellence Scholarship (×5) & Merit Student (×2)"
+subtitle = "China University of Geosciences (Beijing)"
+date = "2022 – 2025"
+content = "Recipient of five Academic Excellence Scholarships, two-time University Merit Student (三好学生), and University Excellent Youth League Member."
+icon = "graduation-cap"
 
-# A second list on the same page
 [[sections]]
-id = "services"
+id = "competitions"
 type = "list"
-title = "Services"
+title = "Selected Academic & Engineering Competitions"
 
 [[sections.items]]
-date = "since 2025"
-title = "Organiser of the group seminar"
-content = "One talk every week. [The programme](https://example.com/seminar) is open to guests."
+date = "2025-05"
+title = "Interdisciplinary Contest in Modeling (MCM/ICM) — Successful Participant (S Award)"
+content = "Team Leader, COMAP (also awarded S Award in Apr. 2024)."
 
 [[sections.items]]
-date = "since 2024"
-title = "Reviewer"
-content = "For journals and conferences on computational physics."
+date = "2025-04"
+title = "\"Challenge Cup\" Extracurricular Academic Science & Technology Competition — Second Prize"
+content = "China University of Geosciences (Beijing)."
 
 [[sections.items]]
-date = "2024"
-title = "Open day of the School of Science"
-content = "A table with magnets and compass needles for young visitors."
+date = "2024-12"
+title = "35th Beijing College Mathematics Competition (Non-Math Group A) — Second Prize"
+content = "Beijing Mathematical Society (following 1st Prize in the 34th edition, Dec. 2023)."
+
+[[sections.items]]
+date = "2024-11"
+title = "Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) — Beijing Second Prize"
+content = "Team Leader, Beijing Division (Group A)."
+
+[[sections.items]]
+date = "2024-06"
+title = "13th Beijing College Structural Design Competition (Group B) — Second Prize"
+content = "Building Structural Engineering Track (also First Prize at CUGB University Round)."
+
+[[sections.items]]
+date = "2024-06"
+title = "11th \"Xuechuang Cup\" Entrepreneurship Simulation Competition — Beijing Second Prize"
+content = "Digital Marketing Track, Beijing Regional Finals."
+
+[[sections.items]]
+date = "2024-05"
+title = "17th Chinese Collegiate Computing Competition — Beijing Third Prize"
+content = "Beijing Municipal \"Shuori Cup\" Division."
+
+[[sections.items]]
+date = "2024-05"
+title = "6th Beijing College Energy Conservation & Emission Reduction Competition — Third Prize"
+content = "Social Practice & Technology Track (also First Prize at CUGB University Round)."
+
+[[sections]]
+id = "service"
+type = "list"
+title = "Leadership & Community Service"
+
+[[sections.items]]
+date = "2023 – 2024"
+title = "Head of Technology Department · CUGB Computer Association"
+content = "Led campus technical support clinics providing free hardware/software troubleshooting and digital literacy guidance for students and faculty."
+
+[[sections.items]]
+date = "2023 – 2024"
+title = "Head of Office Department · Youth Volunteer Association, School of Engineering and Technology"
+content = "Coordinated student volunteering operations and public-service initiatives across the school."
+
+[[sections.items]]
+date = "2022 – 2026"
+title = "Organization Committee Member · Class 10022241 Youth League Branch"
+content = "Supported class organization and academic community building throughout four years of undergraduate study."
+
+[[sections.items]]
+date = "2022 – 2026"
+title = "Campus & Alumni Outreach Volunteer (299+ Verified Hours)"
+content = "Accumulated 299 hours of verified volunteer service, including serving as student lead for winter admissions outreach at Yangming High School."

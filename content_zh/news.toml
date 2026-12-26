@@ -1,22 +1,33 @@
-# 按此顺序显示，最新动态放在最前。content 支持 Markdown，链接写作 [文字](https://example.com)。
-[[news]]
-date = "2026-12"
-content = "量子多体求解器的[社区基准测试](/publications/rossi2026benchmark)论文已被接收 🎉"
-
 [[news]]
 date = "2026-11"
-content = "新文章：[在浏览器里运行伊辛模型](/blog/ising-in-the-browser)（英文）。"
+content = "国家发明专利 **CN 122332677 B**《一种氧通量对煤燃烧过程及判定指标的影响智能分析方法》获得授权。"
+links = [{ label = "查看专利", url = "/publications#patents", icon = "award" }]
 
-# 动态也可附带按钮
+[[news]]
+date = "2026-09"
+content = "进入**清华大学安全科学学院**攻读工学硕士学位，开展电气火灾方向研究。"
+
+[[news]]
+date = "2026-09"
+content = "国家发明专利 **CN 122330870 B**《基于InSAR技术的地表回弹变形可视化实时监测方法》获得授权。"
+links = [{ label = "查看专利", url = "/publications#patents", icon = "award" }]
+
 [[news]]
 date = "2026-06"
-content = "在某某大学暑期学校作关于随机方程的报告。"
-links = [{ label = "幻灯片", url = "/slides/existence-of-solutions.pdf", icon = "presentation" }]
+content = "获评**希尔威/希尔薇奖学金（10,000 RMB）**，并以专业第 1（1/23）成绩毕业于中国地质大学（北京）安全工程专业。"
 
 [[news]]
-date = "2026-02"
-content = "关于[温度梯度下的磁体](/publications/liu2026gradient)的预印本已上线。"
+date = "2026-03"
+content = "合作论文[煤低温氧化多因素耦合机器学习预测模型](/publications/chang2026coupled)发表于 *Combustion Science and Technology*（SCI）。"
+
+[[news]]
+date = "2025-12"
+content = "合作论文[旋流喷嘴结构对液氮雾化降温效果的影响数值模拟](/publications/su2025swirl)发表于《中国安全生产科学技术》（北大核心）。"
+
+[[news]]
+date = "2025-10"
+content = "合作论文[新质生产力对城乡收入差距的影响研究](/publications/zhang2025nqpf)发表于 *Environment, Development and Sustainability*（Springer，SCI Q2）。"
 
 [[news]]
 date = "2025-09"
-content = "开始在某某大学攻读博士学位。"
+content = "第一作者论文[氧通量对新疆苇湖梁煤燃烧过程及其判定指标的影响](/publications/lu2025oxygen)发表于《西安科技大学学报》（北大核心）。"

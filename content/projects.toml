@@ -1,107 +1,62 @@
 type = "card"
 title = "Projects"
-description = "Software and side projects that grew out of my research."
+description = "Current graduate research focus and flagship undergraduate research projects in fire safety science, multiphase CFD, and physics-informed modeling."
 columns = 2
+image_fit = "contain"
 
-# Each block is a card. Every line is optional.
 [[items]]
-title = "Low-Rank Lindblad"
-subtitle = "with Alan Turing and Jane Doe"
-date = "2025 – Present"
-content = "Follows open quantum systems without ever writing down the full density matrix. The rank adapts to the error that you allow."
+title = "Electrical Fire Safety & Intelligent Early Warning"
+subtitle = "Graduate Research Focus · School of Safety Science, Tsinghua University"
+date = "Sep. 2026 – Present"
+content = "Focusing on **electrical fire safety**, abnormal heating dynamics, and intelligent early warning methods for electrical systems under complex operating environments. Dedicated to integrating physical electro-thermal modeling with data-driven diagnostics to strengthen industrial and building fire prevention."
 width = "full"
-image = "/papers/lindblad-spectrum.webp"
-link = "/publications/liu2026lowrank"
-badges = ["Open source"]
-tags = ["Python", "Quantum dynamics"]
+image = "/projects/electrical-fire-safety.webp"
+badges = ["Current Focus"]
+tags = ["Electrical Fire Safety", "Thermal Modeling", "Early Warning"]
+
+[[items]]
+title = "Physics-Enhanced Deep Learning for Surface Rebound Deformation"
+subtitle = "B.Eng. Thesis · China University of Geosciences (Beijing)"
+date = "2025 – 2026"
+content = "Developed a dual-stream **Physics-Informed Deep Learning (PIDL)** architecture combining LSTM hydrological memory, MLP spatial heterogeneity modeling, and Terzaghi effective-stress constitutive penalty constraints to forecast groundwater-recovery-driven surface rebound in Xiong'an New Area. Validated on 5-year SBAS-InSAR observations with a test **RMSE of 1.699 mm**, capturing the late-2025 subsidence-to-rebound inflection point and resulting in granted invention patent **CN 122330870 B**."
+image = "/projects/xiongan-pidl-rebound.webp"
+badges = ["B.Eng. Thesis"]
+tags = ["Physics-Informed ML", "LSTM / MLP", "SBAS-InSAR", "Python"]
 links = [
-  { label = "Code", url = "https://github.com/xyjoey/PRISM", icon = "github" },
-  { label = "Documentation", url = "https://example.com/low-rank/docs", icon = "book-open" },
+  { label = "Granted Patent", url = "/publications#patents", icon = "award" }
 ]
 
 [[items]]
-title = "Stability Atlas"
-subtitle = "with Sarah O'Connor"
-date = "2024 – Present"
-content = "Draws the stability region of any Runge–Kutta method from its table of coefficients, and says how large a time step may be."
-image = "/papers/runge-kutta-stability.webp"
-link = "https://example.com/stability-atlas"
-badges = ["Open source"]
-tags = ["Python", "Numerical analysis"]
+title = "Oxygen Flux Regulation in Coal Spontaneous Combustion"
+subtitle = "National Undergraduate Innovation Project (A156) · Principal Investigator"
+date = "2024 – 2025"
+content = "Led systematic temperature-programmed combustion experiments on Xinjiang Weihuliang coal under varying oxygen fluxes (1.043–2.433 g/s). Identified a **critical oxygen flux threshold (1.119–1.802 g/s)** above which convective cooling suppresses oxidation, and proposed two dynamic gas indicators (`CO₂/CO` and `(C(CO₂) + C(CO)) / C⁰(CO₂)`) for staged coal-fire warning. Published as a **first-author** PKU Core paper and granted invention patent **CN 122332677 B**."
+image = "/papers/oxygen-flux-coal.webp"
+link = "/publications/lu2025oxygen"
+badges = ["National PI"]
+tags = ["Combustion Kinetics", "Fire Warning", "Origin", "Experiments"]
 links = [
-  { label = "Code", url = "https://github.com/xyjoey/PRISM", icon = "github" },
-  { label = "Paper", url = "/publications/liu2024stability", icon = "file-text" },
+  { label = "Paper", url = "/publications/lu2025oxygen", icon = "file-text" },
+  { label = "Granted Patent", url = "/publications#patents", icon = "award" }
 ]
 
 [[items]]
-title = "Hyperbolic Lattices"
-subtitle = "with Charlie Brown"
-date = "2023"
-content = "Builds regular tilings of the hyperbolic plane and runs spin models on them. Every site knows its neighbours, even where the picture gets too small to see."
-image = "/papers/hyperbolic-ising.webp"
-link = "https://example.com/hyperbolic-lattices"
-tags = ["C++", "Monte Carlo"]
+title = "Cryogenic Liquid Nitrogen Swirl Atomization for Fire Suppression"
+subtitle = "CFD Multiphase Modeling & Experimental Study · Core Contributor"
+date = "2025"
+content = "Constructed a coupled **VOF–LES cryogenic two-phase flow** and liquid-nitrogen micro-explosion model in ANSYS Fluent to optimize swirl nozzle structural parameters (straight tube diameter, swirl groove, contraction angle, and outlet orifice). Identified the optimal geometry (`120°` contraction angle, `2.4 mm` outlet) balancing spray coverage and penetration for rapid thermal suppression, validated experimentally on lithium-ion battery thermal runaway."
+image = "/papers/swirl-ln2-atomization.webp"
+link = "/publications/su2025swirl"
+tags = ["ANSYS Fluent", "VOF–LES CFD", "Liquid Nitrogen", "Battery Safety"]
 links = [
-  { label = "Code", url = "https://github.com/xyjoey/PRISM", icon = "github" },
-  { label = "Video", url = "https://example.com/ising-talk", icon = "video" },
+  { label = "Paper", url = "/publications/su2025swirl", icon = "file-text" }
 ]
 
 [[items]]
-title = "Chain Compare"
-subtitle = "A community project with 16 authors"
-date = "2026"
-content = "Reference energies for 24 quantum many-body models, and scripts that run eleven solvers on all of them."
-width = "full"
-image = "/papers/spin-chain-levels.webp"
-link = "https://example.com/benchmark"
-badges = ["Open data"]
-tags = ["Benchmark", "Many-body physics"]
-links = [
-  { label = "Dataset", url = "https://example.com/benchmark/data", icon = "database" },
-  { label = "Paper", url = "/publications/rossi2026benchmark", icon = "file-text" },
-]
-
-# Sections stand below the cards. With an id, a section has an address: /projects#pictures
-[[sections]]
-id = "pictures"
-type = "gallery"
-title = "Pictures from simulations"
-columns = 3
-
-[[sections.items]]
-image = "/gallery/ising-ordered.webp"
-title = "Cold"
-content = "An Ising magnet below its critical temperature: almost all spins agree."
-
-[[sections.items]]
-image = "/gallery/ising-critical.webp"
-title = "Critical"
-content = "The same magnet at $T_c$, with islands of every size."
-
-[[sections.items]]
-image = "/gallery/ising-disordered.webp"
-title = "Hot"
-content = "Far above $T_c$, only neighbours still know of each other."
-
-[[sections.items]]
-image = "/gallery/double-slit.webp"
-title = "Double slit"
-content = "A wave packet, shortly after it has passed two slits."
-
-[[sections.items]]
-image = "/gallery/hofstadter-butterfly.webp"
-title = "Hofstadter's butterfly"
-content = "Energies of electrons on a lattice, for each strength of the magnetic field."
-
-[[sections.items]]
-image = "/gallery/stochastic-allen-cahn.webp"
-title = "Two phases"
-content = "The Allen–Cahn equation with noise. The small islands are about to vanish."
-
-# Any HTML can be a section, such as a map or a video. This one is a program in the file content/ising.html.
-[[sections]]
-id = "simulation"
-type = "embed"
-title = "Try it: an Ising model"
-description = "Below $T_c \\approx 2.27$ the spins agree with each other, above it they do not. How the program works is in the [blog](/blog/ising-in-the-browser)."
-source = "ising.html"
+title = "Cinema Fire Evacuation Risk Assessment & Mitigation (ASET vs. RSET)"
+subtitle = "Beijing Municipal Undergraduate Innovation Project · Principal Investigator"
+date = "2023 – 2025"
+content = "Conducted field surveys and coupled **PyroSim** fire/smoke dispersion modeling (temperature, CO concentration, visibility → ASET) with **Pathfinder** occupant evacuation simulations (RSET) for complex cinema venues. Established quantitative risk criteria and formulated actionable egress path optimization, emergency response protocols, and low-flammability material mitigation guidelines."
+image = "/projects/cinema-fire-evacuation.webp"
+badges = ["Municipal PI"]
+tags = ["PyroSim", "Pathfinder", "Fire Risk", "Evacuation Modeling"]

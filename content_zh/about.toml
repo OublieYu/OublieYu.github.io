@@ -1,40 +1,50 @@
 type = "about"
-title = "关于我"
+title = "关于"
 
 [profile]
 research_interests = [
-  "计算物理",
-  "数值分析",
-  "开放量子系统",
-  "统计力学"
+  "电气火灾安全与早期预警",
+  "煤自燃氧化动力学",
+  "液氮低温灭火与多相流仿真",
+  "安全领域物理增强机器学习"
 ]
 
-# 首页由以下区块按顺序组成。不需要的区块可整块删除。
 [[sections]]
 id = "about"
 type = "markdown"
 source = "bio.md"
-title = "关于我"
+title = "个人简介"
+
+[[sections]]
+id = "education"
+type = "timeline"
+title = "教育背景"
+
+[[sections.items]]
+title = "工学硕士 · 安全科学"
+subtitle = "清华大学安全科学学院"
+place = "北京 / 深圳 / 合肥"
+date = "2026.09 – 2028.06（预计）"
+content = "目前研究方向聚焦于**电气火灾安全**、异常发热机理与智能风险预警。"
+icon = "graduation-cap"
+
+[[sections.items]]
+title = "工学学士 · 安全工程"
+subtitle = "中国地质大学（北京）工程技术学院"
+place = "北京"
+date = "2022.09 – 2026.07"
+content = "专业排名 **1 / 23**（前 5%）· GPA **3.72 / 4.00**（加权均分 **90.61 / 100**）。两次获评国家奖学金，大四获希尔威/希尔薇奖学金。毕业论文：《地下水回升驱动下地表回弹变形的物理增强深度学习预测模型》。"
+icon = "graduation-cap"
 
 [[sections]]
 id = "featured_publications"
 type = "publications"
-title = "精选论文"
+title = "代表性论文"
 filter = "selected"
-limit = 5
+limit = 4
 
 [[sections]]
 id = "news"
 type = "list"
-title = "动态"
+title = "动态与里程碑"
 source = "news.toml"
-
-# 博客的最新文章
-[[sections]]
-id = "posts"
-type = "posts"
-title = "最新文章"
-limit = 2
-
-# 其他区块：卡片、时间线、图库、按钮、地图和视频，适用于所有页面，写法见
-# https://github.com/xyjoey/PRISM/wiki/页面和区块

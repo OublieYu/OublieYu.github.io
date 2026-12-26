@@ -1,107 +1,62 @@
 type = "card"
-title = "项目"
-description = "源于研究的软件与小项目。"
+title = "研究项目"
+description = "当前研究生主攻方向及本科阶段代表性科研课题。"
 columns = 2
+image_fit = "contain"
 
-# 每个块是一张卡片，所有字段均可省略。
 [[items]]
-title = "低秩 Lindblad 求解器"
-subtitle = "与艾伦·图灵、Jane Doe 合作"
-date = "2025 – 至今"
-content = "模拟开放量子系统，全程无需写出完整的密度矩阵，秩按允许误差自动调整。"
+title = "电气火灾安全与智能早期预警"
+subtitle = "当前研究生主攻方向 · 清华大学安全科学学院"
+date = "2026.09 – 至今"
+content = "聚焦**电气火灾安全**方向，面向复杂工况下的电气系统异常热隐患与火灾防控需求，结合物理电热机理建模与数据驱动诊断方法探索高可靠早期预警技术。"
 width = "full"
-image = "/papers/lindblad-spectrum.webp"
-link = "/publications/liu2026lowrank"
-badges = ["开源"]
-tags = ["Python", "量子动力学"]
+image = "/projects/electrical-fire-safety.webp"
+badges = ["Current Focus"]
+tags = ["电气火灾安全", "电热机理", "早期预警"]
+
+[[items]]
+title = "地下水回升驱动下地表回弹变形的物理增强深度学习预测模型"
+subtitle = "本科毕业论文 · 中国地质大学（北京）"
+date = "2025 – 2026"
+content = "针对雄安新区地下水长期恢复期地表由沉降转向弹塑性回弹的非对称力学过程，构建融合太沙基有效应力原理与 LSTM+MLP 双流结构的**物理增强深度学习（PIDL）**模型。在 5 年 SBAS-InSAR 观测测试集上实现 **RMSE = 1.699 mm**，精准捕捉 2025 年末形变拐点，衍生授权发明专利 **CN 122330870 B**。"
+image = "/projects/xiongan-pidl-rebound.webp"
+badges = ["B.Eng. Thesis"]
+tags = ["物理增强深度学习", "LSTM / MLP", "SBAS-InSAR", "Python"]
 links = [
-  { label = "代码", url = "https://github.com/xyjoey/PRISM", icon = "github" },
-  { label = "文档", url = "https://example.com/low-rank/docs", icon = "book-open" },
+  { label = "已授权专利", url = "/publications#patents", icon = "award" }
 ]
 
 [[items]]
-title = "稳定性图集"
-subtitle = "与 Sarah O'Connor 合作"
-date = "2024 – 至今"
-content = "由系数表画出任意 Runge–Kutta 方法的稳定区域，并给出最大稳定时间步长。"
-image = "/papers/runge-kutta-stability.webp"
-link = "https://example.com/stability-atlas"
-badges = ["开源"]
-tags = ["Python", "数值分析"]
+title = "氧通量对煤燃烧过程及其判定指标的影响实验研究"
+subtitle = "国家级大学生创新创业训练计划项目（A156）· 第一负责人"
+date = "2024 – 2025"
+content = "通过程序升温实验系统研究新疆苇湖梁煤在不同氧通量（1.043–2.433 g/s）下的耗氧、放热及氧化动力学规律，首次揭示 **1.119–1.802 g/s 临界氧通量阈值**，提出 `CO₂/CO` 与 `(C(CO₂) + C(CO)) / C⁰(CO₂)` 两项动态预警指标。成果以**第一作者**发表于北大核心期刊并获授权发明专利 **CN 122332677 B**。"
+image = "/papers/oxygen-flux-coal.webp"
+link = "/publications/lu2025oxygen"
+badges = ["National PI"]
+tags = ["煤自燃动力学", "火灾预警", "Origin", "实验研究"]
 links = [
-  { label = "代码", url = "https://github.com/xyjoey/PRISM", icon = "github" },
-  { label = "论文", url = "/publications/liu2024stability", icon = "file-text" },
+  { label = "查看论文", url = "/publications/lu2025oxygen", icon = "file-text" },
+  { label = "已授权专利", url = "/publications#patents", icon = "award" }
 ]
 
 [[items]]
-title = "双曲格子"
-subtitle = "与 Charlie Brown 合作"
-date = "2023"
-content = "生成双曲平面的规则镶嵌，并在其上运行自旋模型。即使在图中小到无法分辨，每个格点的邻居关系依然准确。"
-image = "/papers/hyperbolic-ising.webp"
-link = "https://example.com/hyperbolic-lattices"
-tags = ["C++", "蒙特卡洛"]
+title = "旋流喷嘴结构对液氮雾化降温效果的影响数值模拟"
+subtitle = "低温两相流 CFD 仿真与锂电池抑制实验 · 核心成员"
+date = "2025"
+content = "基于 ANSYS Fluent 构建耦合 **VOF–LES** 的液氮低温两相流与微爆炸模型，系统优化直通管直径、旋流槽直径、收缩角及出口直径等关键结构参数，确定 **120° 收缩角、2.4 mm 出口直径** 等最优匹配区间，并开展锂电池热失控液氮抑制实验验证。"
+image = "/papers/swirl-ln2-atomization.webp"
+link = "/publications/su2025swirl"
+tags = ["ANSYS Fluent", "VOF–LES CFD", "液氮灭火", "锂电安全"]
 links = [
-  { label = "代码", url = "https://github.com/xyjoey/PRISM", icon = "github" },
-  { label = "视频", url = "https://example.com/ising-talk", icon = "video" },
+  { label = "查看论文", url = "/publications/su2025swirl", icon = "file-text" }
 ]
 
 [[items]]
-title = "多体求解器对比"
-subtitle = "16 位作者参与的社区项目"
-date = "2026"
-content = "收录 24 个量子多体模型的参考能量，以同一套脚本测试十一种求解器。"
-width = "full"
-image = "/papers/spin-chain-levels.webp"
-link = "https://example.com/benchmark"
-badges = ["开放数据"]
-tags = ["基准测试", "多体物理"]
-links = [
-  { label = "数据集", url = "https://example.com/benchmark/data", icon = "database" },
-  { label = "论文", url = "/publications/rossi2026benchmark", icon = "file-text" },
-]
-
-# 区块显示在卡片之后。设有 id 的区块有独立地址：/projects#pictures
-[[sections]]
-id = "pictures"
-type = "gallery"
-title = "模拟图片"
-columns = 3
-
-[[sections.items]]
-image = "/gallery/ising-ordered.webp"
-title = "低温"
-content = "临界温度以下的伊辛磁体，自旋几乎全部一致。"
-
-[[sections.items]]
-image = "/gallery/ising-critical.webp"
-title = "临界"
-content = "同一磁体处于 $T_c$，各种大小的自旋岛并存。"
-
-[[sections.items]]
-image = "/gallery/ising-disordered.webp"
-title = "高温"
-content = "远高于 $T_c$ 时，只有相邻的自旋还有关联。"
-
-[[sections.items]]
-image = "/gallery/double-slit.webp"
-title = "双缝"
-content = "刚刚穿过两条狭缝的波包。"
-
-[[sections.items]]
-image = "/gallery/hofstadter-butterfly.webp"
-title = "霍夫施塔特蝴蝶"
-content = "格点上电子的能量，每个高度对应一种磁场强度。"
-
-[[sections.items]]
-image = "/gallery/stochastic-allen-cahn.webp"
-title = "两相"
-content = "带噪声的 Allen–Cahn 方程，小岛即将消失。"
-
-# 任何 HTML 均可作为区块，如地图或视频。此处为 content/ising.html 中的程序，中英文页面共用。
-[[sections]]
-id = "simulation"
-type = "embed"
-title = "互动演示：伊辛模型"
-description = "低于 $T_c \\approx 2.27$ 时自旋趋于一致，高于该温度则趋于无序。程序原理见[博客](/blog/ising-in-the-browser)（英文）。"
-source = "ising.html"
+title = "电影院火灾疏散风险分析及减缓研究（ASET vs. RSET）"
+subtitle = "北京市级大学生创新创业项目 · 第一负责人"
+date = "2023 – 2025"
+content = "结合实地调研，综合运用 **PyroSim** 模拟火灾烟气温度、CO 浓度与能见度以确定可用安全疏散时间（ASET），运用 **Pathfinder** 仿真人员疏散必需时间（RSET），建立定量风险判定依据并提出疏散路径优化、应急预案改进与低燃性材料应用策略。"
+image = "/projects/cinema-fire-evacuation.webp"
+badges = ["Municipal PI"]
+tags = ["PyroSim", "Pathfinder", "火灾风险评估", "疏散仿真"]

@@ -1,20 +1,35 @@
 type = "publication"
-title = "论文"
-description = "我撰写和参与的论文。"
+title = "论文与专利"
+description = "精选同行评审学术期刊论文及已授权国家发明专利。带 `†` 标识为通信作者。"
 source = "publications.bib"
 
-# 排序、分组、筛选等选项沿用 content/publications.toml，在此处填写则只影响中文页面。
-# 全部选项：https://github.com/xyjoey/PRISM/wiki/论文
+filters = ["search", "year", "keywords"]
+max_authors = 10
+short_venues = false
+paper_pages = true
+previews = "crop"
 
-# 按钮的中文名称，图标沿用 content/publications.toml。
-[[buttons]]
-field = "poster"
-label = "海报"
+[[sections]]
+id = "patents"
+type = "cards"
+title = "已授权国家发明专利"
+description = "本科科研阶段获国家知识产权局正式授权的发明专利（专利权人：中国地质大学（北京））。"
+columns = 2
 
-[[buttons]]
-field = "dataset"
-label = "数据集"
+[[sections.items]]
+title = "一种氧通量对煤燃烧过程及判定指标的影响智能分析方法"
+subtitle = "金霖昕、苏贺涛、卢宇涛 · 专利权人：中国地质大学（北京）"
+date = "2026年11月授权"
+content = "**国家发明专利授权公告号：CN 122332677 B**（专利号 `ZL 2026 1 0461774.7`，申请日 2026-04-09，授权公告日 2026-11-13）。面向煤自燃过程氧通量临界调控与多指标动态预警提供智能分析方法。"
+badges = ["Granted Patent"]
+tags = ["煤自燃防控", "氧通量", "智能预警"]
+icon = "shield-check"
 
-[[buttons]]
-field = "project"
-label = "项目主页"
+[[sections.items]]
+title = "基于InSAR技术的地表回弹变形可视化实时监测方法"
+subtitle = "金霖昕、苏贺涛、卢宇涛 · 专利权人：中国地质大学（北京）"
+date = "2026年9月授权"
+content = "**国家发明专利授权公告号：CN 122330870 B**（专利号 `ZL 2026 1 0460723.2`，申请日 2026-04-09，授权公告日 2026-09-15）。面向地下水回升引起的地表回弹变形实现基于 SBAS-InSAR 的实时可视化监测。"
+badges = ["Granted Patent"]
+tags = ["SBAS-InSAR", "地表形变", "实时监测"]
+icon = "radar"

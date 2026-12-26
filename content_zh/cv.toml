@@ -1,12 +1,14 @@
 type = "text"
-title = "简历"
+title = "个人简历"
 source = "cv.md"
 
-# 以下区块显示在 cv.md 的文字之后。未填写 title 的区块没有标题。
 [[sections]]
 id = "download"
 type = "links"
-links = [{ label = "下载 PDF 简历", url = "/cv.pdf", icon = "download" }]
+links = [
+  { label = "下载英文简历 (PDF)", url = "/cv.pdf", icon = "download" },
+  { label = "发送邮件", url = "mailto:OublieYu@163.com", icon = "mail" }
+]
 
 [[sections]]
 id = "education"
@@ -14,65 +16,115 @@ type = "timeline"
 title = "教育背景"
 
 [[sections.items]]
-title = "物理学博士"
-subtitle = "某某大学"
-place = "城市，国家"
-date = "2025 – 至今"
-content = "研究开放量子系统的数值方法，导师为导师甲教授和导师乙博士。"
+title = "工学硕士 · 安全科学"
+subtitle = "清华大学安全科学学院"
+place = "北京 / 深圳 / 合肥"
+date = "2026.09 – 2028.06（预计）"
+content = "研究方向：电气火灾安全、异常热隐患机理与智能早期预警。"
 icon = "graduation-cap"
 
 [[sections.items]]
-title = "自然科学学士"
-subtitle = "某某大学"
-place = "城市，国家"
-date = "2021 – 2025"
-content = "一等荣誉毕业，毕业论文为[《含时薛定谔方程的分裂方法》](/publications/liu2025thesis)。"
+title = "工学学士 · 安全工程"
+subtitle = "中国地质大学（北京）工程技术学院"
+place = "北京"
+date = "2022.09 – 2026.07"
+content = "GPA：**3.72 / 4.00** · 加权平均分：**90.61 / 100** · 专业排名：**1 / 23（前 5%）**。核心课程：工程热力学（96.5）、概率论与数理统计（96.4）、线性代数（98.2）、程序设计基础 A（100）、系统安全工程（93.4）、安全监测与控制（91.8）。"
 icon = "graduation-cap"
 
 [[sections]]
-id = "positions"
+id = "experience"
 type = "timeline"
-title = "工作经历"
+title = "科研与工程实践经历"
 
 [[sections.items]]
-title = "助教"
-subtitle = "某某大学"
-date = "2025 – 至今"
-content = "计算物理与统计力学两门课程，详见[教学](/teaching)。"
-icon = "presentation"
+title = "硕士研究生 · 电气火灾安全方向"
+subtitle = "清华大学安全科学学院"
+place = "北京 / 深圳 / 合肥"
+date = "2026.09 – 至今"
+content = "开展电气火灾致灾机理与早期智能预警方向研究。"
+icon = "flame"
 
 [[sections.items]]
-title = "本科生研究助理"
-subtitle = "某某大学，导师乙博士课题组"
-date = "2023 – 2025"
-content = "在弯曲格子上做蒙特卡洛模拟，并为两篇论文编写代码。"
+title = "本科科研与大创项目负责人"
+subtitle = "中国地质大学（北京）工程技术学院"
+place = "北京"
+date = "2023.12 – 2026.06"
+content = "负责国家级与北京市级大学生创新项目，开展煤自燃氧通量动力学、液氮旋流雾化 CFD 仿真、电影院火灾疏散仿真及雄安新区 SBAS-InSAR 地表回弹物理增强深度学习预测研究，发表 4 篇代表性期刊论文并获授权 2 项国家发明专利。"
 icon = "flask-conical"
 
 [[sections.items]]
-title = "暑期实习生"
-subtitle = "示例科学软件研究所"
-date = "2024 年夏"
-content = "将一个张量网络库的显卡运行速度提高到原来的四倍。"
-icon = "cpu"
+title = "安全工程专业现场实习"
+subtitle = "首钢集团等企业现场安全实践"
+place = "北京"
+date = "2024.07 – 2024.08"
+content = "开展高风险设备安全规程学习、粉尘与噪声监测及 JSA/HAZOP 风险分析，主导编制《作业环境粉尘浓度评估报告》（3 项改进建议获采纳），获评“最佳实践团队”。"
+icon = "hard-hat"
 
-# 简短的文字可直接写在此处，无需单独的文件。两个半宽区块并排显示。
+[[sections]]
+id = "publications_summary"
+type = "publications"
+title = "代表性论文"
+filter = "selected"
+limit = 4
+
+[[sections]]
+id = "patents_summary"
+type = "list"
+title = "已授权国家发明专利"
+
+[[sections.items]]
+date = "2026-11"
+title = "CN 122332677 B — 一种氧通量对煤燃烧过程及判定指标的影响智能分析方法"
+content = "金霖昕、苏贺涛、**卢宇涛** · 专利权人：中国地质大学（北京）（专利号 `ZL 2026 1 0461774.7`）。"
+
+[[sections.items]]
+date = "2026-09"
+title = "CN 122330870 B — 基于InSAR技术的地表回弹变形可视化实时监测方法"
+content = "金霖昕、苏贺涛、**卢宇涛** · 专利权人：中国地质大学（北京）（专利号 `ZL 2026 1 0460723.2`）。"
+
+[[sections]]
+id = "honors_summary"
+type = "list"
+title = "主要荣誉与奖学金"
+
+[[sections.items]]
+date = "2025 – 2026"
+title = "希尔威 / 希尔薇奖学金（10,000 RMB）"
+content = "中国地质大学（北京）。"
+
+[[sections.items]]
+date = "2022 – 2024"
+title = "本科生国家奖学金（2 次）"
+content = "中华人民共和国教育部（2022–2023、2023–2024 学年）。"
+
+[[sections.items]]
+date = "2023 – 2024"
+title = "全国大学生数学竞赛（非数学 A 类）二等奖（2 次）"
+content = "第十五届、第十六届，中国数学会。"
+
+[[sections.items]]
+date = "2022 – 2025"
+title = "专业奖学金（5 次）与校级三好学生（2 次）"
+content = "中国地质大学（北京），另获 4 项国家级、8 项省部级竞赛奖项。"
+
 [[sections]]
 id = "skills"
 type = "markdown"
-title = "技能"
+title = "专业技能"
 width = "half"
 content = """
-- **编程：** Python、C++、Julia，必要时使用 Fortran
-- **方法：** 蒙特卡洛、张量网络、分裂方法、高性能计算
+- **编程与数据：** Python、MATLAB、Origin、LaTeX
+- **仿真与安全工程：** ANSYS Fluent（CFD）、PyroSim（FDS）、Pathfinder、AutoCAD
+- **研究方法：** 物理增强机器学习、燃烧与传热动力学、定量火灾风险评估（JSA / HAZOP / ASET–RSET）
 """
 
 [[sections]]
 id = "languages"
 type = "markdown"
-title = "语言"
+title = "语言与服务"
 width = "half"
 content = """
-- **中文：** 母语
-- **英文：** 流利
-- **法文：** 基础
+- **语言能力：** 中文（母语）、英语（CET-6、CET-4，具备流畅英文文献阅读与写作能力）
+- **资格证书：** 计算机二级（Python）、心肺复苏（CPR）认证
+- **志愿服务：** 累计 299 小时，曾任校计算机协会技术部部长
 """

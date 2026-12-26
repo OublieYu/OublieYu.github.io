@@ -3,13 +3,12 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Computational physics",
-  "Numerical analysis",
-  "Open quantum systems",
-  "Statistical mechanics"
+  "Electrical Fire Safety & Early Warning",
+  "Coal Spontaneous Combustion Kinetics",
+  "Cryogenic Fire Suppression & Multiphase CFD",
+  "Physics-Informed Machine Learning for Safety"
 ]
 
-# The home page is made of sections, in this order. To remove one, delete its block.
 [[sections]]
 id = "about"
 type = "markdown"
@@ -17,24 +16,35 @@ source = "bio.md"
 title = "About"
 
 [[sections]]
+id = "education"
+type = "timeline"
+title = "Education"
+
+[[sections.items]]
+title = "M.Eng. in Safety Science"
+subtitle = "School of Safety Science, Tsinghua University"
+place = "Beijing / Shenzhen / Hefei, China"
+date = "Sep. 2026 – Jun. 2028 (Expected)"
+content = "Current research focuses on **electrical fire safety**, abnormal thermal risk analysis, and intelligent early warning."
+icon = "graduation-cap"
+
+[[sections.items]]
+title = "B.Eng. in Safety Engineering"
+subtitle = "School of Engineering and Technology, China University of Geosciences (Beijing)"
+place = "Beijing, China"
+date = "Sep. 2022 – Jul. 2026"
+content = "Rank **1 / 23** (Top 5%) · GPA **3.72 / 4.00** (Weighted Avg. **90.61 / 100**). National Scholarship (×2) and Silvercorp Mining Scholarship. Thesis: *Physics-Enhanced Deep Learning Prediction Model for Surface Rebound Deformation Driven by Groundwater Recovery*."
+icon = "graduation-cap"
+
+[[sections]]
 id = "featured_publications"
 type = "publications"
 title = "Selected Publications"
 filter = "selected"
-limit = 5
+limit = 4
 
 [[sections]]
 id = "news"
 type = "list"
-title = "News"
+title = "News & Milestones"
 source = "news.toml"
-
-# The newest posts of the blog
-[[sections]]
-id = "posts"
-type = "posts"
-title = "From the blog"
-limit = 2
-
-# There are also cards, timelines, galleries, buttons, maps and videos. All of them work on every page:
-# https://github.com/xyjoey/PRISM/wiki/Pages-and-sections

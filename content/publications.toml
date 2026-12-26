@@ -1,39 +1,35 @@
 type = "publication"
 title = "Publications"
-description = "Papers that I have written or contributed to."
+description = "Selected peer-reviewed journal articles and granted invention patents. Names marked with `†` denote corresponding authors."
 source = "publications.bib"
 
-# How the list looks. You can delete each of these lines.
-filters = ["search", "year", "type", "keywords"]    # [] shows none of them
-max_authors = 6                 # longer lists open with a click, and you are always shown
-short_venues = true             # shows venue_short = {NeurIPS} from the .bib file in place of the full name
-paper_pages = true              # gives each paper a page of its own, which Google Scholar can find
-# order = "oldest"              # or "newest" (as now), or "file" for the order in the .bib file
-# group_by = "year"             # or "type"
-# numbering = "down"            # or "up"
-# previews = "whole"            # or "square", "crop" (as now), "none"
+filters = ["search", "year", "keywords"]
+max_authors = 10
+short_venues = false
+paper_pages = true
+previews = "crop"
 
-# Your own buttons for papers. PDF, DOI, Paper, arXiv, Code, Slides and Video are there already.
-#
-# To add a button, copy a block below and change the text between the quotation marks.
-# - field: one word of your choice. Each paper with a line of this name in publications.bib gets the button.
-#   The line holds a web address, or the name of a file: poster = {my-poster.pdf} opens public/poster/my-poster.pdf.
-# - label: the text on the button.
-# - icon: a name from https://v0.lucide.dev/icons, an emoji, or an image: "/icons/poster.svg" for the file public/icons/poster.svg.
-#   Leave it out for a button without an icon.
-#
-# With field = "pdf", "code" and so on, you change the text or icon of a button that is there already.
-[[buttons]]
-field = "poster"
-label = "Poster"
-icon = "image"
+[[sections]]
+id = "patents"
+type = "cards"
+title = "Granted Invention Patents"
+description = "Authorized Chinese national invention patents arising from undergraduate research at China University of Geosciences (Beijing)."
+columns = 2
 
-[[buttons]]
-field = "dataset"
-label = "Dataset"
-icon = "database"
+[[sections.items]]
+title = "Intelligent Analysis Method for the Influence of Oxygen Flux on Coal Combustion Process and Determination Indicators"
+subtitle = "Linxin Jin, Hetao Su, Yutao Lu · Assignee: China University of Geosciences (Beijing)"
+date = "Granted Nov. 2026"
+content = "**Chinese Invention Patent No. CN 122332677 B** (Application `ZL 2026 1 0461774.7`, filed Apr. 9, 2026; granted Nov. 13, 2026). Provides an intelligent framework for quantifying oxygen-flux effects, critical thresholds, and dynamic early-warning indicators in coal spontaneous combustion."
+badges = ["Granted Patent"]
+tags = ["Coal Fire Safety", "Oxygen Flux", "Early Warning"]
+icon = "shield-check"
 
-[[buttons]]
-field = "project"
-label = "Project page"
-icon = "globe"
+[[sections.items]]
+title = "Visual Real-Time Monitoring Method for Surface Rebound Deformation Based on InSAR Technology"
+subtitle = "Linxin Jin, Hetao Su, Yutao Lu · Assignee: China University of Geosciences (Beijing)"
+date = "Granted Sep. 2026"
+content = "**Chinese Invention Patent No. CN 122330870 B** (Application `ZL 2026 1 0460723.2`, filed Apr. 9, 2026; granted Sep. 15, 2026). Establishes a real-time visualization and monitoring methodology for groundwater-driven surface rebound deformation using SBAS-InSAR time-series data."
+badges = ["Granted Patent"]
+tags = ["SBAS-InSAR", "Geomechanical Safety", "Real-Time Monitoring"]
+icon = "radar"

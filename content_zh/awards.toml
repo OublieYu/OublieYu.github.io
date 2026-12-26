@@ -1,54 +1,105 @@
 type = "card"
-title = "奖项"
-description = "荣誉、资助与学术服务。"
+title = "荣誉奖项"
+description = "本科阶段获得的代表性奖学金、学科与工程竞赛奖项及社会服务经历。"
 columns = 2
 
-# 卡片还支持 image、link、links、tags 和 badges 字段。
 [[items]]
-title = "最佳论文奖"
-subtitle = "示例数论会议"
-date = "2024"
-content = "获奖论文是与 John Smith、艾伦·图灵合作的[一个构造性证明](/publications/smith2024constructive)。"
+title = "本科生国家奖学金（2 次）"
+subtitle = "中华人民共和国教育部"
+date = "2022–2023 & 2023–2024 学年"
+content = "连续两学年荣获国家奖学金（全国本科生前约 0.2%），表彰在学业成绩与科研创新方面的突出表现。"
+badges = ["National Honor"]
 icon = "trophy"
 
 [[items]]
-title = "博士生奖学金"
-subtitle = "某某大学"
-date = "2025 – 2028"
-content = "三年资助，用于开放量子系统研究。"
-icon = "graduation-cap"
+title = "希尔威 / 希尔薇奖学金（10,000 RMB）"
+subtitle = "中国地质大学（北京）"
+date = "2025–2026 学年（大四）"
+content = "面向学业排名顶尖（专业第 1/23）、具备高水平科研成果与竞赛表现的优秀高年级本科生设立的高额社会捐赠奖学金。"
+badges = ["Scholarship"]
+icon = "award"
 
 [[items]]
-title = "优秀毕业论文奖"
-subtitle = "某某大学理学院"
-date = "2025"
-content = "物理专业当年最佳本科毕业论文。"
+title = "全国大学生数学竞赛（非数学 A 类）二等奖（2 次）"
+subtitle = "中国数学会"
+date = "2023.12 & 2024.12"
+content = "连续荣获第十五届、第十六届全国大学生数学竞赛国家二等奖，同时获北京市赛区一等奖（第 34 届）与二等奖（第 35 届）。"
+badges = ["National Prize"]
 icon = "medal"
 
 [[items]]
-title = "会议差旅资助"
-subtitle = "示例物理学会"
-date = "2023"
-content = "赴东京参加示例计算物理会议并作报告。"
-icon = "plane"
+title = "专业奖学金（5 次）与校级三好学生（2 次）"
+subtitle = "中国地质大学（北京）"
+date = "2022 – 2025"
+content = "累计 5 次获评专业奖学金，两次获校级“三好学生”称号及校级“优秀共青团员”称号。"
+icon = "graduation-cap"
 
-# 同一页上的第二个列表
 [[sections]]
-id = "services"
+id = "competitions"
 type = "list"
-title = "学术服务"
+title = "代表性学科与工程竞赛"
 
 [[sections.items]]
-date = "2025 至今"
-title = "课题组讨论班组织者"
-content = "每周一场报告，[日程](https://example.com/seminar)公开，欢迎旁听。"
+date = "2025-05"
+title = "美国大学生数学建模竞赛（MCM/ICM）— Successful Participant（S 奖）"
+content = "第一负责人（2024 年 4 月亦获 S 奖）。"
 
 [[sections.items]]
-date = "2024 至今"
-title = "审稿人"
-content = "为计算物理方向的期刊和会议审稿。"
+date = "2025-04"
+title = "“挑战杯”大学生课外学术科技作品竞赛 — 校级二等奖"
+content = "中国地质大学（北京）。"
 
 [[sections.items]]
-date = "2024"
-title = "理学院开放日"
-content = "为小参观者布置磁铁与指南针展台。"
+date = "2024-12"
+title = "北京市第三十五届大学生数学竞赛（非数学专业甲组）— 二等奖"
+content = "北京数学会（2023 年 12 月第 34 届获北京市一等奖）。"
+
+[[sections.items]]
+date = "2024-11"
+title = "全国大学生数学建模竞赛北京赛区甲组 — 北京市二等奖"
+content = "第一负责人，北京市数学建模协会。"
+
+[[sections.items]]
+date = "2024-06"
+title = "第十三届北京市大学生建筑结构设计竞赛（B 组）— 北京市二等奖"
+content = "房屋建筑结构方向（校级结构设计大赛获一等奖）。"
+
+[[sections.items]]
+date = "2024-06"
+title = "第十一届“学创杯”全国大学生创业综合模拟大赛 — 北京市二等奖"
+content = "数字营销模拟赛项北京市选拔赛。"
+
+[[sections.items]]
+date = "2024-05"
+title = "第 17 届中国大学生计算机设计大赛北京市“朔日杯” — 三等奖"
+content = "北京市级赛区。"
+
+[[sections.items]]
+date = "2024-05"
+title = "第六届北京市大学生节能节水低碳减排社会实践与科技竞赛 — 三等奖"
+content = "校级选拔赛获一等奖。"
+
+[[sections]]
+id = "service"
+type = "list"
+title = "学生工作与志愿服务"
+
+[[sections.items]]
+date = "2023 – 2024"
+title = "技术部部长 · 中国地质大学（北京）计算机协会"
+content = "牵头校园计算机义务维修与技术支持窗口服务，帮助师生解决软硬件问题并普及计算机知识。"
+
+[[sections.items]]
+date = "2023 – 2024"
+title = "办公室部长 · 工程技术学院青年志愿者协会"
+content = "负责学院青年志愿服务项目协调、组织运行与公益活动推进。"
+
+[[sections.items]]
+date = "2022 – 2026"
+title = "组织委员 · 10022241 团支部"
+content = "服务班级学风与集体建设，所在班级获评校级优秀班集体及五四团支部。"
+
+[[sections.items]]
+date = "2022 – 2026"
+title = "志愿服务累计 299 小时"
+content = "包括常态化技术志愿服务及担任阳明中学寒假返校招生宣讲负责人。"

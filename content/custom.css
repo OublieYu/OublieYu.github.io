@@ -1,0 +1,132 @@
+/* Custom Editorial Polish — Warm Terracotta & Deep Slate
+   Harmonized with the Beijing red-wall portrait ("我与地坛") */
+
+/* 1. Subtle architectural terracotta accent hairline along top of viewport */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent) 0%, #d4825a 55%, var(--accent) 100%);
+  z-index: 60;
+  pointer-events: none;
+}
+
+/* 2. Refined portrait framing — echoes the warm vermilion wall & charcoal jacket */
+.profile {
+  top: 5.5rem !important;
+}
+
+main section[id] {
+  scroll-margin-top: 6rem;
+}
+
+.profile > a:first-child,
+.profile > div:first-child {
+  border: 2px solid color-mix(in srgb, var(--accent) 26%, var(--neutral-200));
+  box-shadow:
+    0 12px 28px -10px color-mix(in srgb, var(--accent) 22%, rgb(20 24 30 / 16%)),
+    0 2px 6px -1px rgb(20 24 30 / 8%);
+}
+
+:root.dark .profile > a:first-child,
+:root.dark .profile > div:first-child {
+  border-color: color-mix(in srgb, var(--accent) 36%, var(--neutral-200));
+  box-shadow:
+    0 14px 32px -10px rgb(0 0 0 / 55%),
+    0 0 0 1px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+/* 3. Editorial research-interests panel with warm terracotta left accent bar */
+.profile .panel {
+  border: 1px solid color-mix(in srgb, var(--neutral-200) 85%, transparent);
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--surface) 72%, var(--background));
+}
+
+:root.dark .profile .panel {
+  background: color-mix(in srgb, var(--surface) 92%, var(--background));
+  border-color: var(--neutral-200);
+  border-left-color: var(--accent);
+}
+
+/* 4. Elevated card refinement: subtle warm terracotta highlight on hover */
+.card {
+  border-color: color-mix(in srgb, var(--neutral-200) 88%, var(--accent) 12%);
+}
+
+.card:hover {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--neutral-200));
+}
+
+:root.dark .card {
+  border-color: var(--neutral-200);
+}
+
+:root.dark .card:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--neutral-200));
+}
+
+/* 5. Crisp typographic hierarchy for section headings */
+main section > h2,
+main h1 {
+  letter-spacing: -0.018em;
+}
+
+main section > h2 {
+  position: relative;
+  padding-bottom: 0.45rem;
+}
+
+main section > h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 2.25rem;
+  height: 2px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 72%, transparent);
+}
+
+/* 6. Clean link underline animation in prose */
+.markdown a {
+  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  text-underline-offset: 3px;
+  transition: color 0.18s ease, text-decoration-color 0.18s ease;
+}
+
+.markdown a:hover {
+  color: var(--accent-text);
+  text-decoration-color: var(--accent);
+}
+
+/* 7. Publication & project preview image crispness & dark-slate letterbox harmony */
+.card img {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card a:has(> img.object-contain),
+.card div:has(> img.object-contain) {
+  background-color: #1a2028;
+  border-radius: var(--radius-lg);
+}
+
+.card:hover img {
+  transform: scale(1.015);
+}
+
+/* 8. Refined warm navigation glass backdrop when scrolled */
+:root[data-scrolled] nav {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* 9. Clean print styling (keeps accent hairline out of printed CV) */
+@media print {
+  body::before {
+    display: none;
+  }
+}

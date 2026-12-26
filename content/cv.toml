@@ -1,12 +1,14 @@
 type = "text"
-title = "CV"
+title = "Curriculum Vitae"
 source = "cv.md"
 
-# These sections stand below the text of cv.md. Without a title, a section has no heading.
 [[sections]]
 id = "download"
 type = "links"
-links = [{ label = "CV as PDF", url = "/cv.pdf", icon = "download" }]
+links = [
+  { label = "Download CV (PDF)", url = "/cv.pdf", icon = "download" },
+  { label = "Email Me", url = "mailto:OublieYu@163.com", icon = "mail" }
+]
 
 [[sections]]
 id = "education"
@@ -14,65 +16,116 @@ type = "timeline"
 title = "Education"
 
 [[sections.items]]
-title = "PhD in Physics"
-subtitle = "University of Example"
-place = "City, Country"
-date = "2025 – Present"
-content = "Numerical methods for open quantum systems. Supervisors: Prof. Advisor One and Dr. Advisor Two."
+title = "M.Eng. in Safety Science"
+subtitle = "School of Safety Science, Tsinghua University"
+place = "Beijing / Shenzhen / Hefei, China"
+date = "Sep. 2026 – Jun. 2028 (Expected)"
+content = "Research focus: Electrical fire safety, thermal hazard modeling, and intelligent early warning."
 icon = "graduation-cap"
 
 [[sections.items]]
-title = "BSc in Natural Science"
-subtitle = "University of Example"
-place = "City, Country"
-date = "2021 – 2025"
-content = "First Class Honours. Thesis: [Splitting Methods for the Time-Dependent Schrödinger Equation](/publications/liu2025thesis)."
+title = "B.Eng. in Safety Engineering"
+subtitle = "School of Engineering and Technology, China University of Geosciences (Beijing)"
+place = "Beijing, China"
+date = "Sep. 2022 – Jul. 2026"
+content = "GPA: **3.72 / 4.00** · Weighted Average: **90.61 / 100** · Major Rank: **1 / 23 (Top 5%)**. Core coursework: Engineering Thermodynamics (96.5), Probability & Statistics (96.4), Linear Algebra (98.2), Programming Fundamentals (100), System Safety Engineering (93.4), Safety Monitoring & Control (91.8)."
 icon = "graduation-cap"
 
 [[sections]]
-id = "positions"
+id = "experience"
 type = "timeline"
-title = "Positions"
+title = "Research & Engineering Experience"
 
 [[sections.items]]
-title = "Teaching Assistant"
-subtitle = "University of Example"
-date = "2025 – Present"
-content = "Computational physics and statistical mechanics. More under [Teaching](/teaching)."
-icon = "presentation"
+title = "Graduate Researcher — Electrical Fire Safety"
+subtitle = "School of Safety Science, Tsinghua University"
+place = "Beijing / Shenzhen / Hefei, China"
+date = "Sep. 2026 – Present"
+content = "Investigating electrical fire mechanisms and early warning methodologies for industrial and urban safety applications."
+icon = "flame"
 
 [[sections.items]]
-title = "Student Research Assistant"
-subtitle = "Group of Dr. Advisor Two, University of Example"
-date = "2023 – 2025"
-content = "Monte Carlo simulations on curved lattices, and the code behind two papers."
+title = "Undergraduate Researcher & Innovation Project PI"
+subtitle = "School of Engineering and Technology, China University of Geosciences (Beijing)"
+place = "Beijing, China"
+date = "Dec. 2023 – Jun. 2026"
+content = "Led national and municipal undergraduate innovation projects on coal spontaneous combustion kinetics, cryogenic liquid nitrogen swirl atomization (CFD), cinema fire evacuation risk (PyroSim & Pathfinder), and physics-informed deep learning for SBAS-InSAR surface rebound prediction. Co-authored four selected journal papers and two granted Chinese invention patents."
 icon = "flask-conical"
 
 [[sections.items]]
-title = "Summer Intern"
-subtitle = "Example Institute for Scientific Software"
-date = "Summer 2024"
-content = "Made a library for tensor networks four times faster on graphics cards."
-icon = "cpu"
+title = "Safety Engineering Field Practice Intern"
+subtitle = "Shougang Group & Industrial Safety Practice Program"
+place = "Beijing, China"
+date = "Jul. 2024 – Aug. 2024"
+content = "Conducted on-site occupational health and high-risk equipment safety inspections (dust and noise monitoring, JSA/HAZOP risk analysis), compiled the *Workplace Dust Concentration Assessment Report* with three adopted improvement recommendations, and received the **Best Practice Team** distinction."
+icon = "hard-hat"
 
-# A short text can also stand here, without a file of its own. Two sections with half the width stand side by side.
+[[sections]]
+id = "publications_summary"
+type = "publications"
+title = "Selected Publications"
+filter = "selected"
+limit = 4
+
+[[sections]]
+id = "patents_summary"
+type = "list"
+title = "Granted Invention Patents"
+
+[[sections.items]]
+date = "2026-11"
+title = "CN 122332677 B — Intelligent Analysis Method for the Influence of Oxygen Flux on Coal Combustion Process and Determination Indicators"
+content = "Linxin Jin, Hetao Su, **Yutao Lu** · Assignee: China University of Geosciences (Beijing) (App. `ZL 2026 1 0461774.7`)."
+
+[[sections.items]]
+date = "2026-09"
+title = "CN 122330870 B — Visual Real-Time Monitoring Method for Surface Rebound Deformation Based on InSAR Technology"
+content = "Linxin Jin, Hetao Su, **Yutao Lu** · Assignee: China University of Geosciences (Beijing) (App. `ZL 2026 1 0460723.2`)."
+
+[[sections]]
+id = "honors_summary"
+type = "list"
+title = "Selected Honors & Scholarships"
+
+[[sections.items]]
+date = "2025 – 2026"
+title = "Silvercorp Mining Scholarship (RMB 10,000)"
+content = "China University of Geosciences (Beijing)."
+
+[[sections.items]]
+date = "2022 – 2024"
+title = "National Scholarship (×2)"
+content = "Ministry of Education of China (2022–2023 & 2023–2024 Academic Years)."
+
+[[sections.items]]
+date = "2023 – 2024"
+title = "National College Mathematics Competition — National Second Prize (×2)"
+content = "15th & 16th editions (Non-Mathematics Category A), Chinese Mathematical Society."
+
+[[sections.items]]
+date = "2022 – 2025"
+title = "Academic Excellence Scholarship (×5) & University Merit Student (×2)"
+content = "China University of Geosciences (Beijing), plus 4 National and 8 Provincial/Municipal competition prizes."
+
 [[sections]]
 id = "skills"
 type = "markdown"
-title = "Skills"
+title = "Technical Skills"
 width = "half"
 content = """
-- **Programming:** Python, C++, Julia, Fortran when necessary
-- **Methods:** Monte Carlo, tensor networks, splitting methods, high-performance computing
+- **Programming & Data:** Python, MATLAB, Origin, LaTeX
+- **Simulation & Safety Engineering:** ANSYS Fluent (CFD), PyroSim (FDS), Pathfinder, AutoCAD
+- **Methods:** Physics-Informed Machine Learning, Thermal & Combustion Kinetics, Quantitative Fire Risk Assessment (JSA / HAZOP / ASET–RSET)
 """
 
 [[sections]]
 id = "languages"
 type = "markdown"
-title = "Languages"
+title = "Languages & Service"
 width = "half"
 content = """
-- **Chinese:** native
-- **English:** fluent
-- **French:** basic
+- **Chinese:** Native
+- **English:** Fluent academic reading & writing (CET-6, CET-4)
+- **Certifications:** National Computer Rank Exam Level 2 (Python), CPR Certified
+- **Volunteering:** 299+ verified hours; former Head of Tech Dept., CUGB Computer Association
 """

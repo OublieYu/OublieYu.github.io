@@ -1,102 +1,81 @@
-# Settings of your website. All fields: https://github.com/xyjoey/PRISM/wiki/All-fields
-# 网站设置，全部字段的中文说明：https://github.com/xyjoey/PRISM/wiki/全部字段
-#
-# A line that starts with # has no effect. To use an example, delete the # in front of each of its lines.
+# PRISM Configuration — Yutao Lu's Academic Homepage
+# Full schema reference: https://github.com/xyjoey/PRISM/wiki/All-fields
 
 [site]
-title = "Jiale Liu"
-description = "Jiale Liu is a PhD student in computational physics at the University of Example."
+title = "Yutao Lu"
+description = "Yutao Lu — M.Eng. Student at the School of Safety Science, Tsinghua University. Research in electrical fire safety, coal spontaneous combustion kinetics, cryogenic fire suppression, and physics-informed machine learning."
+url = "https://oublieyu.github.io"
 favicon = "/favicon.svg"
-# The date at the bottom is the day on which the website was made. This line shows another text there.
-# last_updated = "December 2026"
-# The address of your finished website. RSS, search engines, Google Scholar and previews of shared links need it.
-# url = "https://username.github.io"
 
 [author]
-name = "Jiale Liu"
-# Other spellings of your name in papers, so that they stand out too
-aliases = ["J. Liu", "刘嘉乐"]
-title = "PhD Student in Computational Physics"
-institution = "University of Example"
+name = "Yutao Lu"
+aliases = ["YuTao Lu", "Yu Tao Lu", "LU Yutao", "Y. Lu", "卢宇涛"]
+title = "M.Eng. Student in Safety Science"
+institution = "School of Safety Science, Tsinghua University"
 avatar = "/bio.jpg"
-# avatar_size = 80              # in percent of the usual size
-# avatar_shape = "circle"       # or "rounded" (as now), "square"
-# avatar_position = "50% 20%"   # which part of a photo that is not square stays visible
-# avatar_link = "/cv"           # what a click on the photo opens
+avatar_shape = "rounded"
+avatar_position = "50% 42%"
+avatar_link = "/cv"
 
 [social]
-# The icons under your name, in this order. An empty line shows no icon.
-email = "john.doe@example.com"
-location = "City, Country"
-location_url = "https://maps.google.com"
+email = "OublieYu@163.com"
+github = "https://github.com/OublieYu"
+location = "Beijing / Shenzhen / Hefei, China"
 location_details = [
-  "Room 123, Science Building,",
-  "University Avenue, City, Country"
+  "School of Safety Science,",
+  "Tsinghua University",
+  "Beijing · Shenzhen · Hefei, China"
 ]
-google_scholar = "https://scholar.google.com"
-orcid = "https://orcid.org"
-github = "https://github.com"
-linkedin = "https://linkedin.com"
-# Many more work the same way, such as x, bluesky, mastodon, semantic_scholar, dblp, researchgate, zhihu, wechat, phone
-# and cv. Write the address, or only your name or number there.
-
-# Links of your own, with any icon from https://v0.lucide.dev/icons
-# With detail, visitors see a text when they point at the icon or tap on it.
-[[links]]
-label = "Our group"
-url = "https://example.com/group"
-icon = "flask-conical"
 
 [[links]]
-label = "Office hours"
-detail = "Tuesday, 14:00 to 16:00, Room 123"
-icon = "clock"
+label = "Publications"
+url = "/publications"
+icon = "book-open"
+
+[[links]]
+label = "Curriculum Vitae"
+url = "/cv"
+icon = "file-text"
 
 [features]
-# The like button under your photo. It only remembers the click in the visitor's browser and counts nothing.
 enable_likes = true
-# Shows all pages below each other on the home page. The blog keeps its own page.
 enable_one_page_mode = false
 
-# What you leave out here comes from the theme
+# Palette A: Warm Terracotta & Deep Editorial Slate
+# Harmonized with the Beijing Ditan red-wall portrait in light & dark modes
 [theme]
-# classic, clay, mono, silver, indigo, paper, ivy or rosewood
-name = "classic"
-# Your own colour for links and buttons, such as "#1e5aa8". It is made darker or lighter where it would be hard to read.
-# accent = "#1e5aa8"
-# What visitors see first: system (as their device is set), light or dark
+name = "clay"
+accent = "#b5422c"
+background = "#faf8f5"
+text = "#1e242b"
+font = "source-serif"
+radius = "medium"
+width = "normal"
+density = "normal"
+cards = "raised"
+menu = "underline"
 mode = "system"
-# switcher = false      # takes away the button for light and dark
-# font = "georgia"      # or source-serif, garamond, palatino, stix, system, inter, geist, helvetica, atkinson
-# radius = "medium"     # round corners: none, small, medium or large
-# width = "normal"      # of the page: narrow, normal or wide
-# density = "normal"    # space between things: compact, normal or spacious
-# For everything else, write CSS into the file content/custom.css.
+switcher = true
 
-# Other colours in dark mode
-# [theme.dark]
-# accent = "gold"
+[theme.dark]
+accent = "#e07a5f"
+background = "#15171b"
+text = "#f3efe8"
 
-# Languages. content/ is in the default language, and content_zh/ is the translation into zh.
+# English-first academic homepage with optional Chinese toggle
 [i18n]
-# false for a website in only one language, the default one
 enabled = true
-locales = ["zh", "en"]
+locales = ["en", "zh"]
 default_locale = "en"
-# How the home page opens: "auto" is the language of the visitor's browser, "fixed" is fixed_locale for everyone
-mode = "auto"
+mode = "fixed"
 fixed_locale = "en"
-# Remembers which language a visitor chose
 persist = true
-# Shows the button for the language at the top
 switcher = true
 
 [i18n.labels]
-zh = "中文"
 en = "English"
+zh = "中文"
 
-# The menu, in this order. Each page is a file in content/: target = "cv" is content/cv.toml.
-# To remove a page, delete its block here and in content_zh/config.toml, and then its files.
 [[navigation]]
 title = "About"
 type = "page"
@@ -115,19 +94,6 @@ type = "page"
 target = "projects"
 href = "/projects"
 
-# The posts are the files in content/blog/
-[[navigation]]
-title = "Blog"
-type = "page"
-target = "blog"
-href = "/blog"
-
-[[navigation]]
-title = "Teaching"
-type = "page"
-target = "teaching"
-href = "/teaching"
-
 [[navigation]]
 title = "Awards"
 type = "page"
@@ -140,41 +106,66 @@ type = "page"
 target = "cv"
 href = "/cv"
 
-# A menu entry can also open another website or a file such as "/slides/talk.pdf". All entries can have an icon.
-# With hidden = true, a page is online but not in the menu.
-# [[navigation]]
-# title = "Lab"
-# type = "link"
-# href = "https://example.com"
-# icon = "flask-conical"
-
-# The bottom of the page has the date and "Built with PRISM". A text and links of your own can stand above them.
 [footer]
-# text = "© Jiale Liu"
-# show_date = false     # leaves out the date
-
-# [[footer.links]]
-# label = "Privacy"
-# url = "https://example.com/privacy"
-
-# Badges on papers, cards and posts: write badges = {Best Paper, Oral} into a paper. Here you can choose their text and colour.
-[[badges]]
-name = "Best Paper"
-label = "🏆 Best Paper"
-color = "goldenrod"
+text = "© 2026 Yutao Lu · School of Safety Science, Tsinghua University"
+show_date = true
 
 [[badges]]
-name = "Oral"
-color = "#0a7d4f"
+name = "First Author"
+label = "First Author"
+color = "#b5422c"
 
 [[badges]]
-name = "Spotlight"
-color = "steelblue"
+name = "SCI"
+label = "SCI"
+color = "#2b5b84"
 
-# Other words for the interface
-# [text]
-# profile.like = "Say hi"
+[[badges]]
+name = "SCI Q2"
+label = "SCI · Q2"
+color = "#1f6f6d"
 
-# Code for the head of every page, such as visitor statistics. It can also be in the file content/head.html.
-# [head]
-# html = """<script defer src="https://stats.example/count.js"></script>"""
+[[badges]]
+name = "PKU Core"
+label = "PKU Core"
+color = "#9e6220"
+
+[[badges]]
+name = "Granted Patent"
+label = "Granted Invention Patent"
+color = "#2e6f56"
+
+[[badges]]
+name = "Current Focus"
+label = "Current Focus"
+color = "#b5422c"
+
+[[badges]]
+name = "National PI"
+label = "National Innovation Project · PI"
+color = "#b5422c"
+
+[[badges]]
+name = "B.Eng. Thesis"
+label = "B.Eng. Thesis"
+color = "#2b5b84"
+
+[[badges]]
+name = "Municipal PI"
+label = "Beijing Municipal Project · PI"
+color = "#6b5a4e"
+
+[[badges]]
+name = "National Honor"
+label = "National Honor"
+color = "#b5422c"
+
+[[badges]]
+name = "Scholarship"
+label = "Merit Scholarship"
+color = "#9e6220"
+
+[[badges]]
+name = "National Prize"
+label = "National Award"
+color = "#2b5b84"

@@ -1,22 +1,33 @@
-# Shown in this order, so put the newest first. Markdown works in content: [text](https://example.com) is a link.
-[[news]]
-date = "2026-12"
-content = "The [community benchmark](/publications/rossi2026benchmark) of quantum many-body solvers has been accepted 🎉"
-
 [[news]]
 date = "2026-11"
-content = "New post: [an Ising model in your browser](/blog/ising-in-the-browser)."
+content = "Our Chinese invention patent **CN 122332677 B** on intelligent analysis of oxygen flux effects in coal combustion was granted (China University of Geosciences, Beijing)."
+links = [{ label = "Patents", url = "/publications#patents", icon = "award" }]
 
-# An entry can also have buttons
+[[news]]
+date = "2026-09"
+content = "Started my **M.Eng.** program at the **School of Safety Science, Tsinghua University**, focusing on electrical fire safety."
+
+[[news]]
+date = "2026-09"
+content = "Our Chinese invention patent **CN 122330870 B** on InSAR-based real-time visual monitoring of surface rebound deformation was granted."
+links = [{ label = "Patents", url = "/publications#patents", icon = "award" }]
+
 [[news]]
 date = "2026-06"
-content = "I gave a talk about noisy equations at the summer school of the University of Example."
-links = [{ label = "Slides", url = "/slides/existence-of-solutions.pdf", icon = "presentation" }]
+content = "Awarded the **Silvercorp Mining Scholarship** (RMB 10,000) and graduated with a B.Eng. in Safety Engineering from China University of Geosciences (Beijing) (Rank 1/23)."
 
 [[news]]
-date = "2026-02"
-content = "Our preprint on [magnets with a temperature gradient](/publications/liu2026gradient) is online."
+date = "2026-03"
+content = "Co-authored paper on [machine learning prediction of coal low-temperature oxidation](/publications/chang2026coupled) published in *Combustion Science and Technology*."
+
+[[news]]
+date = "2025-12"
+content = "Co-authored paper on [liquid nitrogen swirl nozzle atomization and cooling](/publications/su2025swirl) published in *Journal of Safety Science and Technology*."
+
+[[news]]
+date = "2025-10"
+content = "Co-authored paper on [New Quality Productive Forces and the urban–rural income gap](/publications/zhang2025nqpf) published in *Environment, Development and Sustainability* (Springer)."
 
 [[news]]
 date = "2025-09"
-content = "I started my PhD at the University of Example."
+content = "First-author paper on [oxygen flux thresholds in coal spontaneous combustion](/publications/lu2025oxygen) published in *Journal of Xi'an University of Science and Technology*."
